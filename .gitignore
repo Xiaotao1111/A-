@@ -1,0 +1,40 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+*.sqlite3
+*.db
+logs/
+*.log
+
+# ---- Node 前端 ----
+node_modules/
+dist/
+build/
+unpackage/
+
+# ---- Spark/Hive 生成数据（运行后自动产生，不入库）----
+warehouse_data/
+metastore_db/
+stream_ck*/
+stream_out*/
+data/raw/
+data/raw_v1_garbled/
+data/state/
+data/stock_daily.json
+*.parquet
+*.crc
+
+# ---- 二进制 / 打包产物 ----
+*.zip
+*.exe
+*.dll
+*.jar
+
+# ---- IDE / 系统 ----
+.idea/
+.vscode/
+.DS_Store
